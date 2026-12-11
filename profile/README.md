@@ -10,6 +10,7 @@ We publish small, reproducible teaching packs for checking the files you send to
 | [kicad-export-compatibility-teaching-pack](https://github.com/pcbapartner/kicad-export-compatibility-teaching-pack) | KiCad 10.0.6 project with unedited BOM and placement exports plus expected import results | MIT |
 | [pcba-fabrication-toolkit](https://github.com/pcbapartner/pcba-fabrication-toolkit) | KiCad plugin that exports Gerber/drill ZIP, BOM, CPL and a pre-flight report (testing release) | GPL-3.0-or-later |
 | [pcba-bom-template](https://github.com/pcbapartner/pcba-bom-template) | CSV templates for a BOM and pick-and-place file, with a pre-send checklist | CC0-1.0 |
+| [pcba-traceability-log-template](https://github.com/pcbapartner/pcba-traceability-log-template) | CSV template with 41 PCBA traceability fields: serials, component lots, SMT process, test, rework and shipment | CC BY 4.0 |
 
 Free browser tools for BOM, placement and Gerber checks: [pcbapartner.com/tools](https://pcbapartner.com/tools/)
 
